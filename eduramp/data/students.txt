@@ -1,0 +1,2 @@
+STU001|Alice Johnson|alice@example.com|22
+STU004|Afreen|afreen@gmail.com|22

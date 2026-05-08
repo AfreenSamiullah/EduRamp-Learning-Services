@@ -1,0 +1,2 @@
+CRS001|Python Basics|8|Dr. Gupta
+CRS002|Data Structures|10|Prof. Mehta

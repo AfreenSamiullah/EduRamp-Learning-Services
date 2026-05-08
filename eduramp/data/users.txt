@@ -1,0 +1,3 @@
+ADMIN|adminadmin|admin|admin@eduramp.com
+STU001|STU001alice|student|alice@example.com
+STU004|STU004afree|student|afreen@gmail.com
